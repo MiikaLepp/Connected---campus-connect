@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connected – Kevätjuhla</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <header>
+        <h1>Connected</h1>
+        <p>Löydä itseäsi kiinnostavat opiskelijatapahtumat</p>
+        <nav>
+            <a href="index.html">Etusivu</a>
+            <a href="tapahtumat.html">Tapahtumat</a>
+            <a href="omat-tapahtumat.html">Omat tapahtumat</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Opiskelijoiden kevätjuhla</h2>
+                <img class="event-image" src="kevatjuhla.webp" alt="Opiskelijat juhlivat yhdessä ulkona">
+            <p>Tule juhlimaan kevättä muiden opiskelijoiden kanssa! Luvassa on musiikkia, hauskanpitoa ja hyvää seuraa. Tapahtuma tarjoaa mukavan mahdollisuuden tavata uusia ihmisiä ja viettää aikaa ystävien kanssa.</p>
+
+            <article>
+                <button class="save-button" type="button" data-event-id="kevatjuhla">Tallenna tapahtuma</button>
+            <p class="save-message" aria-live="polite"></p>
+
+            <h3>Tapahtuman tiedot</h3>
+                <p><strong>Päivämäärä:</strong> 20. maaliskuuta 2027</p>
+                <p><strong>Aika:</strong> klo 18.00–23.00</p>
+                <p><strong>Paikka:</strong> Kaupungin keskusta</p>
+                <p><strong>Hinta:</strong> 5 €</p>
+            </article>
+        </section>
+
+        <a class="button" href="tapahtumat.html">Takaisin tapahtumiin</a>
+    </main>
+
+    <footer>
+        <p>Connected – opiskelijatapahtumat yhdessä paikassa.</p>
+    </footer>
+
+    <script src="tallennus.js"></script>
+</body>
+</html>
