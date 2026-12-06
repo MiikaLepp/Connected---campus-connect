@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Connected - Tapahtumat</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Connected</h1>
+        <p>Löydä itseäsi kiinnostavat opiskelijatapahtumat</p>
+
+        <nav>
+            <a href="index.html">Etusivu</a>
+            <a href="tapahtumat.html">Tapahtumat</a>
+            <a href="omat-tapahtumat.html">Omat tapahtumat</a>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Tulevat tapahtumat</h2>
+            <p>
+                Tutustu tuleviin opiskelijatapahtumiin ja löydä
+                itsellesi kiinnostavaa tekemistä.
+            </p>
+        </section>
+
+        <section>
+            <article>
+                <h3>Opiskelijoiden peli-ilta</h3>
+                <img class="event-image" src="peli-ilta.webp" alt="Opiskelijat pelaavat lautapelejä">
+                <p>Rentoa yhdessäoloa ja lautapelejä muiden opiskelijoiden kanssa.</p>
+                <p><strong>Paikka:</strong> Kampus</p>
+                <p><strong>Hinta:</strong> Maksuton</p>
+                <a class="button" href="tapahtuma.html">Tutustu peli-iltaan</a>
+                <button class="save-button" type="button" data-event-id="peli-ilta">Tallenna tapahtuma</button>
+            </article>
+
+            <article>
+                <h3>Opiskelijoiden kevätjuhla</h3>
+                <img class="event-image" src="kevatjuhla.webp" alt="Opiskelijat juhlivat yhdessä ulkona">
+                <p>Ilta täynnä musiikkia, hauskanpitoa ja hyvää seuraa.</p>
+                <p><strong>Paikka:</strong> Kaupungin keskusta</p>
+                <p><strong>Hinta:</strong> 5 €</p>
+                <a class="button" href="kevatjuhla.html">Tutustu kevätjuhlaan</a>
+                <button class="save-button" type="button" data-event-id="kevatjuhla">Tallenna tapahtuma</button>
+            </article>
+
+            <article>
+                <h3>Uusien opiskelijoiden tapaaminen</h3>
+                <img class="event-image" src="tapaaminen.webp" alt="Opiskelijat tapaavat ja tutustuvat toisiinsa">
+                <p>Tule tutustumaan muihin opiskelijoihin ja viettämään aikaa yhdessä.</p>
+                <p><strong>Paikka:</strong> Kampus</p>
+                <p><strong>Hinta:</strong> Maksuton</p>
+                <a class="button" href="tapaaminen.html">Tutustu tapaamiseen</a>
+                <button class="save-button" type="button" data-event-id="tapaaminen">Tallenna tapahtuma</button>
+            </article>
+
+            <article>
+                <h3>Opiskelijoiden piknik</h3>
+                <img class="event-image" src="piknik.webp" alt="Piknik-eväät viltillä puistossa">
+                <p>Tule nauttimaan ulkoilmasta, eväistä ja mukavasta seurasta muiden opiskelijoiden kanssa.</p>
+                <p><strong>Paikka:</strong> Kaupungin puisto</p>
+                <p><strong>Hinta:</strong> Maksuton</p>
+                <a class="button" href="piknik.html">Tutustu piknikiin</a>
+                <button class="save-button" type="button" data-event-id="piknik">Tallenna tapahtuma</button>
+            </article>
+
+            <article>
+                <h3>Leffailta opiskelijoille</h3>
+                <img class="event-image" src="leffailta.webp" alt="Opiskelijoiden ulkoilmaelokuvailta">
+                <p>Vietä rento elokuvailta muiden opiskelijoiden seurassa. Ota mukaan omat herkut!</p>
+                <p><strong>Paikka:</strong> Kampus</p>
+                <p><strong>Hinta:</strong> 3 €</p>
+                <a class="button" href="leffailta.html">Tutustu leffailtaan</a>
+                <button class="save-button" type="button" data-event-id="leffailta">Tallenna tapahtuma</button>
+            </article>
+
+
+        </section>
+    </main>
+
+    <footer>
+        <p>Connected – opiskelijatapahtumat yhdessä paikassa.</p>
+    </footer>
+
+    <script src="tallennus.js"></script>
+</body>
+</html>
